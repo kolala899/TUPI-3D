@@ -1,0 +1,5 @@
+{
+  "name": "CardioRenal 3D Pharmacology Lab",
+  "description": "Describe a clinical scenario and study it on a whole 3D human body with selectable organs, detailed heart, brain, glomerulus and nephron models driven by a cardiorenal simulator, a dose-dependent clinical pharmacology window (PK and PD), a study guide, quiz and AI tutor.",
+  "requestFramePermissions": []
+}
